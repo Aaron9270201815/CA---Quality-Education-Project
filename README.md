@@ -1,8 +1,8 @@
-﻿# SDG 10 - Reduced Inequalities
+﻿# SDG 4 - Quality Education
 
-A simple website about UN Sustainable Development Goal 10, built with HTML, CSS and JavaScript (DOM).
+A simple website about UN Sustainable Development Goal 4, made with HTML, CSS and JavaScript.
 
-Open `SDG10 Reduced Inequalities/index.html` in a browser to view it.
+Open `SDG4 Quality Education/index.html` in a browser to view it.
 
 Author: Aaron McDonnell
 
